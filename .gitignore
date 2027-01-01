@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (download with: python src/download_data.py)
+data/raw/
+
+# Trained models (re-create with src/train.py)
+models/*.joblib
+
+# macOS
+.DS_Store
